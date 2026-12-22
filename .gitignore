@@ -1,0 +1,9 @@
+# kettle-node-crow/core-hll
+.idea/
+.env.local
+tmp/
+*.bak
+*.swo
+.cache/
+*.log
+.DS_Store
